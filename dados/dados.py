@@ -8,15 +8,7 @@
 
 #Os id dos novos valores vao ser o id do ultimo valor + 1
 
-#pra usar a tabela ja fiz uma funcao dentro de func.calcular_custo_kwh
-#nome da funcao Calcular_Custo_Kwh
-#ela recebe apenas o valor em kwh (ex:230) e ja retorna o valor gasto,ta um pouco confuso mas funciona
-tabela_consumo = [
-    [(0,100),0.6],
-    [(101,200),0.8],
-    [(201,300),1.0],
-    [(301,"x"),1.3]
-]
+
 
 imoveis = [
     {
@@ -36,6 +28,18 @@ imoveis = [
         "nome": "Fabrica de Chapeu",
         "tipo": "industrial",
         "meta_kwh": 160
+    },
+    {
+        "id": 3,
+        "nome": "Casa do Joaquin",
+        "tipo": "residencial",
+        "meta_kwh": 300
+    },
+    {
+        "id": 4,
+        "nome": "Casa do Paulin",
+        "tipo": "residencial",
+        "meta_kwh": 240
     }
 ]
 
@@ -56,13 +60,13 @@ registros = [
         "id": 2,
         "id_imovel": 0,
         "data": "2026-09",
-        "kwh": 194
+        "kwh": 130
     },
     {
         "id": 3,
         "id_imovel": 0,
         "data": "2026-10",
-        "kwh": 245
+        "kwh": 0
     },
     {
         "id": 4,
@@ -80,7 +84,7 @@ registros = [
         "id": 6,
         "id_imovel": 1,
         "data": "2026-09",
-        "kwh": 140
+        "kwh": 190
     },
     {
         "id": 7,
@@ -92,7 +96,7 @@ registros = [
         "id": 8,
         "id_imovel": 2,
         "data": "2026-07",
-        "kwh": 165
+        "kwh": 0
     },
     {
         "id": 9,
@@ -102,7 +106,7 @@ registros = [
     },
     {
         "id": 10,
-        "id_imovel": 2,
+        "id_imovel": 3,
         "data": "2026-09",
         "kwh": 210
     },
@@ -111,5 +115,77 @@ registros = [
         "id_imovel": 2,
         "data": "2026-10",
         "kwh": 180
+    },
+        {
+        "id": 12,
+        "id_imovel": 0,
+        "data": "2026-07",
+        "kwh": 230
+    },
+    {
+        "id": 12,
+        "id_imovel": 3,
+        "data": "2026-08",
+        "kwh": 260
+    },
+    {
+        "id": 14,
+        "id_imovel": 1,
+        "data": "2026-09",
+        "kwh": 130
+    },
+    {
+        "id": 15,
+        "id_imovel": 0,
+        "data": "2026-10",
+        "kwh": 342
+    },
+    {
+        "id": 16,
+        "id_imovel": 3,
+        "data": "2026-07",
+        "kwh": 150
+    },
+    {
+        "id": 17,
+        "id_imovel": 1,
+        "data": "2026-08",
+        "kwh": 15
+    },
+    {
+        "id": 18,
+        "id_imovel": 3,
+        "data": "2026-09",
+        "kwh": 190
+    },
+    {
+        "id": 19,
+        "id_imovel": 0,
+        "data": "2026-10",
+        "kwh": 190
+    },
+    {
+        "id":20,
+        "id_imovel": 2,
+        "data": "2026-07",
+        "kwh": 0
+    },
+    {
+        "id": 21,
+        "id_imovel": 2,
+        "data": "2026-08",
+        "kwh": 145
+    },
+    {
+        "id": 22,
+        "id_imovel": 0,
+        "data": "2026-09",
+        "kwh": 210
+    },
+    {
+        "id": 23,
+        "id_imovel": 3,
+        "data": "2026-10",
+        "kwh": 374
     }
 ]

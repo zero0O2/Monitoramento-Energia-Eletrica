@@ -6,17 +6,21 @@ Equipe: Carlos Daniel + Dante Alves Melgaço
 https://www.figma.com/board/tO5nIw45uXCCfHMgdXuxlx/projeto?node-id=0-1&t=n0JFYnqa4io5GwCW-0
 
 <pre>
-    _main - Carlos 
-    _menu - Carlos 
-    _cadastrar_imovel - Dante
-    _registrar_consumo - Carlos
-    _buscar_imoveis - Carlos
-    _buscar_registros Carlos 
-    _atualizar_registro - Carlos 
-    _alertas - Dante
-    economia_potecial - Carlos
-
+        atualizados
+    _alertas - update
+    relatorio - update
+    
+        feitos
+    _main  
+    _menu  
+    _cadastrar_imovel 
+    _registrar_consumo 
+    _buscar_imoveis 
+    _buscar_registros  
+    _atualizar_registro  
+    economia_potecial
+    
+        pendentes
     comparar_meses - 
-    relatorio -
 </pre>
 

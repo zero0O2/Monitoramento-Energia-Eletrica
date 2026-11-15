@@ -1,4 +1,5 @@
 from dados.dados import registros
+from func.bucar_registros_imovel import Bucar_Registros_Imovel
 
 def Formatar_Data_input():
     while True:
@@ -51,9 +52,7 @@ def Buscar_Registros():
         registros_busca = []
 
         if tipo_busca == "1":
-            for registro in registros:
-                if registro["id_imovel"] == id_imovel_input:
-                    registros_busca.append(registro)
+            registros_busca = Bucar_Registros_Imovel(id_imovel_input)
 
         if tipo_busca == "2":
             print(f"\n{'-Informe que data a busca termina-': ^45}")

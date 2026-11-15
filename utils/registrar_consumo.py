@@ -1,4 +1,6 @@
 from dados.dados import imoveis,registros
+import func.formatacao_textos as texto
+
 """
 medelo de imovel
 {
@@ -10,7 +12,7 @@ medelo de imovel
 """
 
 def Registrar_Consumo():
-    print(f"{'REGISTRAR CONSUMO':-^45}\n")
+    texto.titulo("REGISTRAR CONSUMO",45)
     while True :
         try:
             id_imovel = int(input("id do imovel: "))
@@ -28,11 +30,10 @@ def Registrar_Consumo():
             continue
         break
     while True:
-        data = ""
         try:
-
             # mes de 1 a 12 (ao guardar a mes na data é feito a formatacao pra ser 2 valores caso so tenha um numero adiciona 0 - :02)
             # data ta vindo como ano-mes (todas tem q vim assim)
+            data = ""
             mes = int(input("Mes 1 a 12: "))
             ano = int(input("Ano (ex:1999): "))
             if mes >= 1 and mes <= 12 and len(str(ano)) == 4 and ano > 0 :

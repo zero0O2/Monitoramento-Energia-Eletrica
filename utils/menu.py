@@ -1,7 +1,7 @@
+import func.formatacao_textos as texto
+
 def Display_Menu(opcoes):
-    print("\n\n"+"="*45)
-    print(f"{' Monitoramento de Energia Elétrica '.upper(): ^45}")
-    print("="*45)
+    texto.titulo("MONITORAMENTO DE ENERGIA ELÉTRICA",45)
     print(f"{"Selecione uma das opções": ^45}\n")
 
     for opcao in opcoes:

@@ -3,7 +3,7 @@
 #ela recebe apenas o valor em kwh (ex:230) e ja retorna o valor gasto,ta um pouco confuso mas funciona
 # IMPORTANTE se vier um valor negativo ou zero ela retorna zero,(fazer verificação apos uso)
 
-from dados.dados import tabela_consumo 
+from dados.variaveis import tabela_consumo 
 def Calcular_Custo_Kwh(kwh):
     if kwh <= 0:
         return 0

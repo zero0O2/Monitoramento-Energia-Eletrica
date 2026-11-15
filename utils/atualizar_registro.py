@@ -1,7 +1,9 @@
-from dados.dados import registros,imoveis
+from dados.dados import registros
 def Atualizar_Registro():
     print(f"{'ATUALIZAR REGISTRO':-^48}\n")
-
+    if len(registros) == 0 :
+        print("nenhum registro foi encontrado, tente novamente")
+        return
     #menuzin
 
     print(f"{'id': ^12}{'id_imovel': ^12}{'data': ^12}{'kwh': ^12}\n")
