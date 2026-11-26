@@ -19,8 +19,8 @@ https://www.figma.com/board/tO5nIw45uXCCfHMgdXuxlx/projeto?node-id=0-1&t=n0JFYnq
     _buscar_registros  
     _atualizar_registro  
     economia_potecial
+    comparar_meses 
     
         pendentes
-    comparar_meses - 
 </pre>
 
