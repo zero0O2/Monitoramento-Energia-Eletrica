@@ -1,3 +1,5 @@
+#Area para Guardar Dados
+
 
 #Os dados iniciais pra gente testar as funcionalidades
 #importar as variaveis que for usar (imoveis, registros) envez de arquivo completo
@@ -7,8 +9,6 @@
 #{"id":(indentificado),"id_imovel":2,"mes":"2026-01","kwh":180}
 
 #Os id dos novos valores vao ser o id do ultimo valor + 1
-
-
 
 imoveis = [
     {
@@ -21,13 +21,13 @@ imoveis = [
         "id": 1,
         "nome": "Comercio Ze das Tapioca",
         "tipo": "comercial",
-        "meta_kwh": 160
+        "meta_kwh": 145
     },
     {
         "id": 2,
         "nome": "Fabrica de Chapeu",
         "tipo": "industrial",
-        "meta_kwh": 160
+        "meta_kwh": 220
     },
     {
         "id": 3,
@@ -37,9 +37,9 @@ imoveis = [
     },
     {
         "id": 4,
-        "nome": "Casa do Paulin",
-        "tipo": "residencial",
-        "meta_kwh": 240
+        "nome": "Fabrica de chocolate",
+        "tipo": "insdustrial",
+        "meta_kwh": 310
     }
 ]
 
@@ -78,7 +78,7 @@ registros = [
         "id": 5,
         "id_imovel": 1,
         "data": "2026-08",
-        "kwh": 15
+        "kwh": 215
     },
     {
         "id": 6,
@@ -106,7 +106,7 @@ registros = [
     },
     {
         "id": 10,
-        "id_imovel": 3,
+        "id_imovel": 2,
         "data": "2026-09",
         "kwh": 210
     },
@@ -116,76 +116,28 @@ registros = [
         "data": "2026-10",
         "kwh": 180
     },
-        {
-        "id": 12,
-        "id_imovel": 0,
-        "data": "2026-07",
-        "kwh": 230
-    },
     {
         "id": 12,
-        "id_imovel": 3,
+        "id_imovel": 4,
+        "data": "2026-07",
+        "kwh": 312
+    },
+    {
+        "id": 13,
+        "id_imovel": 4,
         "data": "2026-08",
-        "kwh": 260
+        "kwh": 345
     },
     {
         "id": 14,
-        "id_imovel": 1,
-        "data": "2026-09",
-        "kwh": 130
-    },
-    {
-        "id": 15,
-        "id_imovel": 0,
-        "data": "2026-10",
-        "kwh": 342
-    },
-    {
-        "id": 16,
-        "id_imovel": 3,
-        "data": "2026-07",
-        "kwh": 150
-    },
-    {
-        "id": 17,
-        "id_imovel": 1,
-        "data": "2026-08",
-        "kwh": 15
-    },
-    {
-        "id": 18,
-        "id_imovel": 3,
-        "data": "2026-09",
-        "kwh": 190
-    },
-    {
-        "id": 19,
-        "id_imovel": 0,
-        "data": "2026-10",
-        "kwh": 190
-    },
-    {
-        "id":20,
-        "id_imovel": 2,
-        "data": "2026-07",
-        "kwh": 0
-    },
-    {
-        "id": 21,
-        "id_imovel": 2,
-        "data": "2026-08",
-        "kwh": 145
-    },
-    {
-        "id": 22,
-        "id_imovel": 0,
+        "id_imovel": 4,
         "data": "2026-09",
         "kwh": 210
     },
     {
-        "id": 23,
-        "id_imovel": 3,
+        "id": 15,
+        "id_imovel": 4,
         "data": "2026-10",
-        "kwh": 374
+        "kwh": 280
     }
 ]

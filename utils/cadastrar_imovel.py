@@ -5,7 +5,7 @@ import func.formatacao_textos as texto
 #apenas testando como funcionalidade o sistema de funcoes externas
 def Cadastrar_Imovel():
     texto.titulo("Cadastro de Imoveis",45)
-    
+
     nome = input("digite o nome do imovel: ")
 
     for tipo in tipos_imoveis:
@@ -37,4 +37,4 @@ def Cadastrar_Imovel():
         "meta_kwh": meta_kwh
     }
     imoveis.append(newImovel)
-    print(imoveis)
+    print(newImovel)

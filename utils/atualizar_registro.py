@@ -1,6 +1,8 @@
 from dados.dados import registros
+import func.formatacao_textos as texto
+
 def Atualizar_Registro():
-    print(f"{'ATUALIZAR REGISTRO':-^48}\n")
+    texto.titulo('ATUALIZAR REGISTRO',55)
     if len(registros) == 0 :
         print("nenhum registro foi encontrado, tente novamente")
         return
@@ -26,7 +28,7 @@ def Atualizar_Registro():
                 break
 
             print("nenhum registro enconntrado, tennte novamente")
-            
+
         except Exception:
             print("id so recebe valores numericos\n")
 

@@ -13,17 +13,19 @@ def Relatorio():
     print(f"Quantidade de Registros - {len(registros)}")
     #aumento queda estavel e zero
     texto.paragrafo("= Situações =",55)
-    
+
     if len(imoveis) == 0 :
         print("Nenhum imovel para relatorio encontrado, tente novamente")
         return
-    
+
     imv_maior_consumo = ()
     imv_menor_consumo = ()
     imv_zero_consumo = []
+    imv_acima_meta = []
     for imovel in imoveis:
         media_consumo = Consumo_Medio_Imovel(imovel["id"])
         imovel_consumo = (imovel,media_consumo)
+        if media_consumo > imovel["meta_kwh"]: imv_acima_meta.append(imovel)
         if imovel_consumo[1] == 0 : imv_zero_consumo.append(imovel_consumo[0])
         else:
             try:
@@ -35,12 +37,12 @@ def Relatorio():
 
         print("="*55)
         print(f"|{f"{imovel["nome"]} - media {media_consumo:.1f} kwh": ^53}|")
-        print(f"|{'':-^53}|")            
+        print(f"|{'':-^53}|")
 
         registros_imovel = Lista_Registros_Data_Decrescente(Bucar_Registros_Imovel(imovel["id"]))
 
         if len(registros_imovel) < 2 :
-            print(f"|{'Imovel sem registros suficientes para comparação':^53}|")  
+            print(f"|{'Imovel sem registros suficientes para comparação':^53}|")
             print(f"|{'':.^53}|")
         else:
             antes_rg = registros_imovel[1]
@@ -50,9 +52,9 @@ def Relatorio():
             percentual_agora_rg = Calcular_Porcentagem_Eco(imovel["meta_kwh"],agora_rg["kwh"])
 
             percentual_antes_agora_rg = Calcular_Porcentagem_Eco(antes_rg["kwh"],agora_rg["kwh"])
-            
-            print(f"|{f' antes | id:{antes_rg["id"]} - data:{antes_rg["data"]} - consumo:{antes_rg["kwh"]} = {percentual_antes_rg:.1f}%':<53}|")
-            print(f"|{f' agora | id:{agora_rg["id"]} - data:{agora_rg["data"]} - consumo:{agora_rg["kwh"]} = {percentual_agora_rg:.1f}%':<53}|")
+
+            print(f"|{f' antes | id:{antes_rg["id"]} - data:{antes_rg["data"]} - consumo:{antes_rg["kwh"]} - {percentual_antes_rg:.1f}%':<53}|")
+            print(f"|{f' agora | id:{agora_rg["id"]} - data:{agora_rg["data"]} - consumo:{agora_rg["kwh"]} - {percentual_agora_rg:.1f}%':<53}|")
 
             print(f"|{'':.^53}|")
 
@@ -65,7 +67,7 @@ def Relatorio():
 
         media_custo = Calcular_Custo_Kwh(media_consumo)
         print(f"|{f'Custo medio total R${media_custo:.2f}':^53}|")
-        
+
         print(f"={'':=^53}=")
 
     try:
@@ -85,3 +87,5 @@ def Relatorio():
     for imovel in imv_zero_consumo:
         print(f"{f'id:{imovel["id"]}    {imovel["nome"]}  tipo:{imovel["tipo"]}  meta:{imovel["meta_kwh"]:.1f} kwh':<53}")
         print(f"{'':.^55}")
+
+    texto.paragrafo(f"= Porcentagem de Imoveis acima da meta - {(len(imv_acima_meta)/len(imoveis)*100):.0f}% =",55)

@@ -1,7 +1,7 @@
 from dados.dados import imoveis
-
+import func.formatacao_textos as texto
 def Buscar_Imoveis():
-    print(f"\n{'Buscar Imoveis':-^45}")
+    texto.titulo("Buscar Imoveis",55)
 
     entradas = {
         "1":"Nome",
@@ -29,13 +29,13 @@ def Buscar_Imoveis():
         #verificações de entradas
         imoveis_busca = [] # recebe todos os valores indetificados pela pesquisa,pode ter mais de 1 valor
 
-        if tipo_busca == "1": #Buscar por Nome
+        if tipo_busca == "1": #Buscar por Nome - pode
             pesquisa_nome = input("Digite o nome do imovel: ").lower().strip()
             for imovel in imoveis:
                 if pesquisa_nome in imovel["nome"].lower():
                     imoveis_busca.append(imovel)
 
-        if tipo_busca == "2":
+        if tipo_busca == "2": #Busca por id
             while True:
                 try:
                     pesquisa_id = int(input("Digite o id do imovel: "))
@@ -54,11 +54,12 @@ def Buscar_Imoveis():
         #Daqui pra baixo é o resultado de todas verificações (apos tudo ter dado certo)
         print(f"\n{f" Imoveis encontrados - {len(imoveis_busca)} ":-^45}\n")
 
-        print(f"{"id" f"{"nome": >15}" f"{"tipo": >15}" f"{"meta_kwh": >15}"}")
-        print("="*50)
+        print(f"|=={f"====|=={"":=<25}==|{"":=^15}|{"":=^15}"}==|")
+        print(f"|  {f"id  |  {"nome": <25}  |{"tipo": ^15}|{"meta_kwh": ^15}"}  |")
+        print(f"|--{f"----|--{"":-<25}--|{"":-^15}|{"":-^15}"}--|")
         for imovel_busca in imoveis_busca:
-            print(f"{imovel_busca["id"]}     {imovel_busca["nome"]}     {imovel_busca["tipo"]}     {imovel_busca["meta_kwh"]}")
-            print("-"*50)
+            print(f"|  {f"{imovel_busca["id"]}  |  {imovel_busca["nome"]: <25}  |{imovel_busca["tipo"]: ^15}|{imovel_busca["meta_kwh"]: ^15}"}  |")
+            print(f"|..{f"....|..{"":.<25}..|{"":.^15}|{"":.^15}"}..|")
 
     
         

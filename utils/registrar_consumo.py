@@ -21,11 +21,11 @@ def Registrar_Consumo():
             continue
         tem_imovel = False
         for imovel in imoveis:
-            if imovel["id"] == id_imovel:                
+            if imovel["id"] == id_imovel:
                 tem_imovel = True
                 break
 
-        if not tem_imovel: 
+        if not tem_imovel:
             print("Imovel não indentificado tente novamente\n")
             continue
         break
@@ -39,7 +39,7 @@ def Registrar_Consumo():
             if mes >= 1 and mes <= 12 and len(str(ano)) == 4 and ano > 0 :
                 data = f"{ano}-{mes:02}"
                 break
-            
+
             print("Data invalida, tente novamente")
         except Exception as e:
             print("Somente numeros permitidos",e)
@@ -56,7 +56,7 @@ def Registrar_Consumo():
     if data_ja_cadastrada:
         print("A data descrita já tem um registro feito")
         print(f"registro ja feito: {registro_repetido}\n")
-        alteracao = input("Deseja continuar e realizar a atualização? ").lower().strip() 
+        alteracao = input("Deseja continuar e realizar a atualização? ").lower().strip()
 
         if alteracao == "n" or alteracao == "nao" or alteracao == "não":
             print(f"\n{'registro cancelado':-^45}")
